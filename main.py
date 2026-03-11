@@ -1,7 +1,7 @@
 # ukol_1
 # autor: Ladislav Simon
 # date: 11Mar2026
-# %%
+
 
 import seaborn as sea
 import matplotlib.pyplot as plt
@@ -18,4 +18,3 @@ plt.figure(figsize=(10,8))
 sea.scatterplot(data=dataset, x=x_axis, y=y_axis, hue=hue, palette="Spectral")
 plt.title("Electric car consumption vs. temperature")
 plt.show
-# %%
